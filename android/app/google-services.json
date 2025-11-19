@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "453932623542",
+    "project_id": "uts-2100016118",
+    "storage_bucket": "uts-2100016118.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:453932623542:android:a76270d748dc38fa9a2817",
+        "android_client_info": {
+          "package_name": "com.example.uts"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDYXF7k8d1Rhq7Ds-Xog3YgiIoUZt5XTvs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
